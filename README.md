@@ -36,7 +36,7 @@ Design and implementation of systems capable of performing triage, enrichment, a
 
 ### Applied Machine Learning in Security Contexts
 
-Behavioral anomaly detection, operator fingerprinting, and session classification using supervised and unsupervised learning approaches. Particular interest in the robustness of models trained on operational data and their susceptibility to evasion through adversarial inputs.
+Anomaly detection and event classification using supervised and unsupervised learning approaches. Particular interest in the robustness of models trained on operational data and their susceptibility to evasion through adversarial inputs.
 
 ---
 
@@ -48,7 +48,7 @@ Findings are validated empirically. Claims about detection efficacy are tested a
 
 Reproducibility is a first-order concern. Methods are documented with sufficient precision that results can be independently verified. This discipline applies equally to tooling, data pipelines, and analytical conclusions.
 
-The work draws from multiple disciplines: network science, formal systems analysis, behavioral psychology as applied to insider threat modeling, and classical computer science. Cross-disciplinary synthesis is deliberate, not incidental.
+The work draws from multiple disciplines: network science, formal systems analysis, and classical computer science. Cross-disciplinary synthesis is deliberate, not incidental.
 
 ---
 
@@ -74,9 +74,6 @@ The following describes categories of completed or ongoing research without refe
 
 **Beacon Detection at Scale**
 Development of statistical methods for identifying low-and-slow command-and-control beaconing behavior within high-volume network traffic. Research examined the limitations of interval-based detection and proposed supplementary approaches based on jitter analysis and connection persistence modeling.
-
-**Behavioral Operator Fingerprinting**
-Research into the feasibility of distinguishing human operators from automated tooling, and identifying individual operator patterns within session telemetry. Work examined keystroke dynamics, query cadence, and dwell-time distribution as classification features.
 
 **Autonomous Triage Pipeline Design**
 Architecture and implementation research for security event triage systems capable of classifying, enriching, and escalating events without human intervention at the first tier. Research included failure mode analysis, false positive management strategies, and the design of audit trails sufficient for post-incident review.
@@ -118,9 +115,6 @@ The security implications of software supply chain complexity, including depende
 
 **Pre-Compromise Detection**
 Methods for detecting attacker activity during the reconnaissance and initial access phases, before post-exploitation tooling is deployed. Research focuses on the indicators available at this stage and the architectural decisions that increase defender visibility during the earliest phases of an intrusion.
-
-**Human Behavior as a Detection Surface**
-The use of operator behavioral telemetry, access pattern analysis, and session dynamics as detection primitives for insider threat and account compromise scenarios. Research examines the privacy implications of this approach alongside its technical feasibility.
 
 ---
 
