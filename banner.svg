@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280">
+  <defs>
+    <linearGradient id="gBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563B8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="gText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="gBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="18%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="#2563B8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="82%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e3a5f" stroke-width="0.4" opacity="0.5"/>
+    </pattern>
+    <filter id="nodeglow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="880" height="280" fill="#0B1220"/>
+  <rect width="880" height="280" fill="url(#grid)"/>
+  <rect width="880" height="280" fill="url(#glowL)"/>
+  <rect width="880" height="280" fill="url(#glowR)"/>
+
+  <!-- Border frame -->
+  <rect x="1" y="1" width="878" height="278" fill="none" stroke="url(#gBorder)" stroke-width="1" opacity="0.6">
+    <animate attributeName="opacity" values="0;0.6" dur="1.2s" begin="0s" fill="freeze"/>
+  </rect>
+
+  <!-- Corner accents TL -->
+  <line x1="1" y1="1" x2="40" y2="1" stroke="#2563B8" stroke-width="2">
+    <animate attributeName="x2" values="1;40" dur="0.6s" begin="0.2s" fill="freeze"/>
+  </line>
+  <line x1="1" y1="1" x2="1" y2="40" stroke="#2563B8" stroke-width="2">
+    <animate attributeName="y2" values="1;40" dur="0.6s" begin="0.2s" fill="freeze"/>
+  </line>
+  <!-- Corner accents TR -->
+  <line x1="879" y1="1" x2="840" y2="1" stroke="#F97316" stroke-width="2">
+    <animate attributeName="x2" values="879;840" dur="0.6s" begin="0.3s" fill="freeze"/>
+  </line>
+  <line x1="879" y1="1" x2="879" y2="40" stroke="#F97316" stroke-width="2">
+    <animate attributeName="y2" values="1;40" dur="0.6s" begin="0.3s" fill="freeze"/>
+  </line>
+  <!-- Corner accents BL -->
+  <line x1="1" y1="279" x2="40" y2="279" stroke="#2563B8" stroke-width="2">
+    <animate attributeName="x2" values="1;40" dur="0.6s" begin="0.4s" fill="freeze"/>
+  </line>
+  <line x1="1" y1="279" x2="1" y2="240" stroke="#2563B8" stroke-width="2">
+    <animate attributeName="y2" values="279;240" dur="0.6s" begin="0.4s" fill="freeze"/>
+  </line>
+  <!-- Corner accents BR -->
+  <line x1="879" y1="279" x2="840" y2="279" stroke="#F97316" stroke-width="2">
+    <animate attributeName="x2" values="879;840" dur="0.6s" begin="0.5s" fill="freeze"/>
+  </line>
+  <line x1="879" y1="279" x2="879" y2="240" stroke="#F97316" stroke-width="2">
+    <animate attributeName="y2" values="279;240" dur="0.6s" begin="0.5s" fill="freeze"/>
+  </line>
+
+  <!-- Network nodes LEFT cluster -->
+  <!-- Hub node -->
+  <circle cx="110" cy="140" r="0" fill="#2563B8" filter="url(#nodeglow)">
+    <animate attributeName="r" values="0;7" dur="0.4s" begin="0.6s" fill="freeze"/>
+  </circle>
+  <!-- Pulse ring 1 -->
+  <circle cx="110" cy="140" r="7" fill="none" stroke="#2563B8" stroke-width="1.5" opacity="0">
+    <animate attributeName="r" values="7;32" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Pulse ring 2 offset -->
+  <circle cx="110" cy="140" r="7" fill="none" stroke="#2563B8" stroke-width="1" opacity="0">
+    <animate attributeName="r" values="7;32" dur="2.4s" begin="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0" dur="2.4s" begin="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Satellite nodes L -->
+  <line x1="110" y1="140" x2="110" y2="140" stroke="#1E40AF" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="110;62" dur="0.5s" begin="0.9s" fill="freeze"/>
+    <animate attributeName="y2" values="140;90" dur="0.5s" begin="0.9s" fill="freeze"/>
+  </line>
+  <circle cx="62" cy="90" r="0" fill="#6366F1">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.4s" fill="freeze"/>
+  </circle>
+
+  <line x1="110" y1="140" x2="110" y2="140" stroke="#1E40AF" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="110;58" dur="0.5s" begin="1.0s" fill="freeze"/>
+    <animate attributeName="y2" values="140;155" dur="0.5s" begin="1.0s" fill="freeze"/>
+  </line>
+  <circle cx="58" cy="155" r="0" fill="#6366F1">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.5s" fill="freeze"/>
+  </circle>
+
+  <line x1="110" y1="140" x2="110" y2="140" stroke="#1E40AF" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="110;80" dur="0.5s" begin="1.1s" fill="freeze"/>
+    <animate attributeName="y2" values="140;200" dur="0.5s" begin="1.1s" fill="freeze"/>
+  </line>
+  <circle cx="80" cy="200" r="0" fill="#2563B8">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.6s" fill="freeze"/>
+  </circle>
+
+  <line x1="110" y1="140" x2="110" y2="140" stroke="#1E40AF" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="110;148" dur="0.5s" begin="1.0s" fill="freeze"/>
+    <animate attributeName="y2" values="140;90" dur="0.5s" begin="1.0s" fill="freeze"/>
+  </line>
+  <circle cx="148" cy="90" r="0" fill="#6366F1">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.5s" fill="freeze"/>
+  </circle>
+
+  <!-- Network nodes RIGHT cluster -->
+  <circle cx="770" cy="140" r="0" fill="#F97316" filter="url(#nodeglow)">
+    <animate attributeName="r" values="0;7" dur="0.4s" begin="0.7s" fill="freeze"/>
+  </circle>
+  <circle cx="770" cy="140" r="7" fill="none" stroke="#F97316" stroke-width="1.5" opacity="0">
+    <animate attributeName="r" values="7;32" dur="2.6s" begin="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0" dur="2.6s" begin="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="770" cy="140" r="7" fill="none" stroke="#F97316" stroke-width="1" opacity="0">
+    <animate attributeName="r" values="7;32" dur="2.6s" begin="2.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0" dur="2.6s" begin="2.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <line x1="770" y1="140" x2="770" y2="140" stroke="#EA580C" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="770;818" dur="0.5s" begin="0.9s" fill="freeze"/>
+    <animate attributeName="y2" values="140;90" dur="0.5s" begin="0.9s" fill="freeze"/>
+  </line>
+  <circle cx="818" cy="90" r="0" fill="#FB923C">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.4s" fill="freeze"/>
+  </circle>
+
+  <line x1="770" y1="140" x2="770" y2="140" stroke="#EA580C" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="770;822" dur="0.5s" begin="1.0s" fill="freeze"/>
+    <animate attributeName="y2" values="140;160" dur="0.5s" begin="1.0s" fill="freeze"/>
+  </line>
+  <circle cx="822" cy="160" r="0" fill="#FB923C">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.5s" fill="freeze"/>
+  </circle>
+
+  <line x1="770" y1="140" x2="770" y2="140" stroke="#EA580C" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="770;800" dur="0.5s" begin="1.1s" fill="freeze"/>
+    <animate attributeName="y2" values="140;200" dur="0.5s" begin="1.1s" fill="freeze"/>
+  </line>
+  <circle cx="800" cy="200" r="0" fill="#F97316">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.6s" fill="freeze"/>
+  </circle>
+
+  <line x1="770" y1="140" x2="770" y2="140" stroke="#EA580C" stroke-width="1" opacity="0.7">
+    <animate attributeName="x2" values="770;728" dur="0.5s" begin="1.0s" fill="freeze"/>
+    <animate attributeName="y2" values="140;90" dur="0.5s" begin="1.0s" fill="freeze"/>
+  </line>
+  <circle cx="728" cy="90" r="0" fill="#FB923C">
+    <animate attributeName="r" values="0;4" dur="0.3s" begin="1.5s" fill="freeze"/>
+  </circle>
+
+  <!-- Cross-network connector line -->
+  <line x1="110" y1="140" x2="110" y2="140" stroke="url(#gBar)" stroke-width="0.8" opacity="0.3" stroke-dasharray="6,4">
+    <animate attributeName="x2" values="110;770" dur="1.2s" begin="1.2s" fill="freeze"/>
+  </line>
+
+  <!-- Main wordmark: 0xPersist -->
+  <text
+    x="440"
+    y="148"
+    font-family="'Courier New', Courier, monospace"
+    font-weight="700"
+    font-size="64"
+    letter-spacing="2"
+    text-anchor="middle"
+    fill="url(#gText)"
+    opacity="0"
+  >0xPersist
+    <animate attributeName="opacity" values="0;1" dur="0.8s" begin="1.4s" fill="freeze"/>
+  </text>
+
+  <!-- Accent bar below wordmark -->
+  <rect x="440" y="162" width="0" height="2" fill="url(#gBar)">
+    <animate attributeName="x" values="440;254" dur="0.7s" begin="1.8s" fill="freeze"/>
+    <animate attributeName="width" values="0;372" dur="0.7s" begin="1.8s" fill="freeze"/>
+  </rect>
+
+  <!-- Tagline -->
+  <text
+    x="440"
+    y="196"
+    font-family="'Courier New', Courier, monospace"
+    font-size="13"
+    letter-spacing="4"
+    text-anchor="middle"
+    fill="#94A3B8"
+    opacity="0"
+  >SECURITY RESEARCH  //  ADVERSARIAL SYSTEMS  //  THREAT INTELLIGENCE
+    <animate attributeName="opacity" values="0;0.85" dur="0.8s" begin="2.2s" fill="freeze"/>
+  </text>
+
+  <!-- Scan line effect -->
+  <rect x="20" y="0" width="840" height="1" fill="#60A5FA" opacity="0">
+    <animate attributeName="y" values="20;260" dur="3s" begin="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.08;0.08;0" dur="3s" begin="2.8s" repeatCount="indefinite"/>
+  </rect>
+
+</svg>
