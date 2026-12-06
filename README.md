@@ -2,7 +2,17 @@
   <img src="./banner.svg" alt="0xPersist" width="880"/>
 </p>
 
-# Research Profile
+# Angel Daniel Gonzalez Gines (0xPersist)
+
+Founder & CEO of [NorthQuinn Inc.](https://northquinn.com), building AVERY, behavioral threat intelligence for enterprise security teams.
+
+**Published research:** [NQ-TIR-2026-001](https://research.northquinn.com/papers/NQ-TIR-2026-001.pdf) · [NQ-DER-2026-001](https://research.northquinn.com/papers/NQ-DER-2026-001.pdf) · [NQ-MTF-2026-001](https://research.northquinn.com/papers/NQ-MTF-2026-001.pdf)  
+**Open source:** [NorthQuinn-Inc on GitHub](https://github.com/NorthQuinn-Inc)  
+**Links:** [angelgines.com](https://angelgines.com) · [research.northquinn.com](https://research.northquinn.com) · [LinkedIn](https://www.linkedin.com/in/angelgonzalezgines)
+
+---
+
+## Research Profile
 
 ## Overview
 
@@ -44,7 +54,7 @@ Anomaly detection and event classification using supervised and unsupervised lea
 
 Research follows a structured, hypothesis-driven methodology. Problems are defined in terms of attacker capability and defender visibility gaps. Each research area begins with a threat model that identifies the adversary, their objectives, their constraints, and the detection surface available to a defender.
 
-Findings are validated empirically. Claims about detection efficacy are tested against both synthetic and real-world data. Where possible, red team validation is used to confirm that detections hold under active evasion attempts rather than passive simulation.
+Findings are grounded in real-world data where available, including NorthQuinn's internet-exposed honeypot sensors. Each paper states what was measured, what was not, and where the method stops working.
 
 Reproducibility is a first-order concern. Methods are documented with sufficient precision that results can be independently verified. This discipline applies equally to tooling, data pipelines, and analytical conclusions.
 
@@ -70,7 +80,7 @@ The work draws from multiple disciplines: network science, formal systems analys
 
 ## Selected Work
 
-The following describes categories of completed or ongoing research without reference to specific repositories or identifiable implementations.
+The following describes categories of completed or ongoing research. Published papers and tools are linked at the top of this page.
 
 **Beacon Detection at Scale**
 Development of statistical methods for identifying low-and-slow command-and-control beaconing behavior within high-volume network traffic. Research examined the limitations of interval-based detection and proposed supplementary approaches based on jitter analysis and connection persistence modeling.
