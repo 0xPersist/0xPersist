@@ -2,7 +2,7 @@
   <img src="./banner.svg" alt="0xPersist" width="880"/>
 </p>
 
-# Angel Daniel Gonzalez Gines (0xPersist)
+# Angel Gonzalez Gines (0xPersist)
 
 Founder & CEO of [NorthQuinn Inc.](https://northquinn.com), building AVERY, behavioral threat intelligence for enterprise security teams.
 
